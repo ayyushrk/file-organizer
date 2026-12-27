@@ -144,4 +144,6 @@ The project uses Python libraries that support Linux, Windows, and macOS. Develo
 
 ## License
 
-No license has been added yet.
+This project is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this software under the terms of the license.
